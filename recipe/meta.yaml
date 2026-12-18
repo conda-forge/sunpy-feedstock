@@ -1,6 +1,6 @@
 {% set name = "sunpy" %}
-{% set version = "8.0.1" %}
-{% set sha256 = "185d545a4a4b04bc8924170d47c25fb4d736e174cf55ff386a2eae52606b1240" %}
+{% set version = "8.0.2" %}
+{% set sha256 = "6478ada94a08fd2f7a0c538f64686a6767a6b96ddb5ab5776cb790b75f21c860" %}
 {% set py_str = (py | string)[0] ~ "." ~ (py | string)[1:] %}
 
 package:
@@ -13,7 +13,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 1
+  number: 0
   python_version_independent: true  # [is_abi3]
   script: {{ PYTHON }} -m pip install . --no-deps -vv
   skip: true  # [is_abi3 and py != 312]
